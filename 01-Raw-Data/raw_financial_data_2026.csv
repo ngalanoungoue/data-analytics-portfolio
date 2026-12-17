@@ -1,0 +1,19 @@
+﻿Transaction_ID;Date;Departement;Categorie;Type;Montant_FCFA;Statut
+TXN-001;2026-01-05;Ventes;Vente Logiciel;Revenu;1500000;Valide
+TXN-002;05/01/2026; marketing ;Publicite En Ligne;Depense;350000;Valide
+TXN-003;2026-01-12;IT;Hebergement Serveur;Depense;120000;Valide
+TXN-003;2026-01-12;IT;Hebergement Serveur;Depense;120000;Valide
+TXN-004;2026-01-20;Ventes;Conseil Data;Revenu;850000;Valide
+TXN-005;2026-02-03;RH;Formation Equipe;Depense;250000;Valide
+TXN-006;2026-02-14;VENTES;Vente Logiciel;Revenu;1800000;Valide
+TXN-007;18-02-2026;Operations;Fournitures Bureau;Depense;95000;En attente
+TXN-008;2026-03-02;Marketing;Creation Contenu;Depense;200000;Valide
+TXN-009;2026-03-10;Ventes;Abonnement Mensuel;Revenu;2100000;Valide
+TXN-010;2026-03-22;IT;Licences Outils;Depense;180000;Valide
+TXN-011;2026-04-04;Ventes;Conseil Data;Revenu;1250000;Valide
+TXN-012;2026-04-15;Operations;Loyer Bureaux;Depense;600000;Valide
+TXN-012;2026-04-15;Operations;Loyer Bureaux;Depense;600000;Valide
+TXN-013;2026-05-06;Marketing;Publicite En Ligne;Depense;410000;Valide
+TXN-014;2026-05-19;Ventes;Vente Logiciel;Revenu;2400000;Valide
+TXN-015;2026-06-08;RH;Recrutement;Depense;300000;Valide
+TXN-016;2026-06-25;Ventes;Abonnement Mensuel;Revenu;2650000;Valide
